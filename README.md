@@ -1,10 +1,10 @@
-﻿# Escencia Celebrations
+﻿# Esencia Celebrations
 
 #### Video Demo: https://youtu.be/SmPRjjxmbto
 
 #### Description:
 
-Escencia Celebrations is a responsive website for an event décor business serving Ellijay and the surrounding North Georgia communities. The site gives prospective customers a clear way to learn about the business, see examples of its work, explore its event services, arrange a consultation, and request a quote. I built it as a small, polished business website rather than a generic portfolio: each section helps a visitor move from inspiration toward getting in touch.
+Esencia Celebrations is a responsive website for an event décor business serving Ellijay and the surrounding North Georgia communities. The site gives prospective customers a clear way to learn about the business, see examples of its work, explore its event services, arrange a consultation, and request a quote. I built it as a small, polished business website rather than a generic portfolio: each section helps a visitor move from inspiration toward getting in touch.
 
 The page opens with the business name, service area, a featured event photograph, and two useful actions: booking a consultation or requesting an event quote. The portfolio has three categories—weddings, birthdays, and other celebrations. Selecting a category updates the gallery on the page, including its title, description, and photo count. Visitors can open any gallery image in a larger view. The services section summarizes décor for weddings, birthdays, and other occasions. The contact area explains how to book a one-hour consultation and includes a form for sharing event and contact details. The footer repeats direct phone, text, email, and Instagram links so customers can find them easily.
 

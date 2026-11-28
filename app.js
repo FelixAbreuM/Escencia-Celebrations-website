@@ -1,4 +1,4 @@
-(() => {
+﻿(() => {
   const collections = {
     weddings: {
       title: "Wedding Portfolio",
@@ -65,7 +65,7 @@
   categoryButtons.forEach(button => button.addEventListener("click", () => showCollection(button.dataset.category)));
   showCollection("weddings");
 
-  const bookingUrl = window.ESCENCIA_SITE_CONFIG?.bookingPageUrl?.trim();
+  const bookingUrl = window.ESENCIA_SITE_CONFIG?.bookingPageUrl?.trim();
   ["nav-book", "hero-book", "calendar-button"].forEach(id => {
     const button = document.getElementById(id);
     if (!button) return;
@@ -91,7 +91,7 @@
   const status = document.getElementById("form-status");
   form.addEventListener("submit", async event => {
     event.preventDefault();
-    const endpoint = window.ESCENCIA_SITE_CONFIG?.quoteSubmissionUrl?.trim();
+    const endpoint = window.ESENCIA_SITE_CONFIG?.quoteSubmissionUrl?.trim();
     if (form.elements.website.value) return;
     // If delivery is not configured, direct the visitor to the existing call/text fallback.
     if (!endpoint) {
@@ -101,7 +101,7 @@
     }
     const submitButton = document.getElementById("quote-submit");
     submitButton.disabled = true;
-    status.textContent = "Sending your request…";
+    status.textContent = "Sending your requestâ€¦";
     status.className = "form-status";
     // Send the form and convert unsuccessful responses into the existing error-message path.
     try {
